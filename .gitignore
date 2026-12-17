@@ -1,1 +1,9 @@
 data/
+.venv/
+artifacts/
+.env
+__pycache__/
+*.csv
+*.xlsx
+*.docx
+.ipynb_checkpoints/
