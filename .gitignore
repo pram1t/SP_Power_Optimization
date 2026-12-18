@@ -8,3 +8,4 @@ __pycache__/
 *.docx
 .ipynb_checkpoints/
 *.internal.md
+*.egg-info/
