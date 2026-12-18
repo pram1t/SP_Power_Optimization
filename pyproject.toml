@@ -1,1 +1,27 @@
-name = "sp_power"
+# test this file by running: python -c "import tomllib; print(tomllib.load(open('pyproject.toml','rb'))['project']['name'])"
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sp_power_optimization"     # the name pip knows it by
+# so we can now do, pip install -e and it will install as sp_power_optimization but to import we can use import sp_power
+version = "0.0.1"                  # semantic versioning: MAJOR.MINOR.PATCH
+description = "Specific power opimization project"
+readme = "README.md"
+requires-python = ">=3.11"         # refuse to install on older Python
+dependencies = [                   # installed ALWAYS
+    "pandas>=2.2",
+    "numpy>=1.26",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5", "jupyter", "matplotlib"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
